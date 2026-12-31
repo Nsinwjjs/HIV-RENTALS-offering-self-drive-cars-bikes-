@@ -1,0 +1,6 @@
+{
+  "name": "Shiv Self Drive",
+  "description": "Premium self-drive cars, SUVs, bikes, and scooters near Abu Road Railway Station and Mount Abu with direct WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

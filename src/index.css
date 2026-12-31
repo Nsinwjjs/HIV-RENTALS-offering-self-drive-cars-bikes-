@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-obsidian: #08090B;
+  --color-charcoal: #111318;
+  --color-surface-container: #181A20;
+  --color-surface-container-high: #22252D;
+  --color-surface-container-highest: #2E323B;
+  --color-outline-variant: #2E323B;
+  --color-outline: #76777D;
+
+  --color-champagne-gold: #D6B36A;
+  --color-champagne-light: #F4CE83;
+  --color-on-primary-container: #261A00;
+  --color-metallic-silver: #C7CDD4;
+  --color-pearl-white: #F5F5F5;
+  --color-slate-muted: #A6A9B0;
+
+  --color-whatsapp-green: #25D366;
+  --color-on-whatsapp-green: #052E16;
+  --color-success: #34D399;
+  --color-on-success: #06281E;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #08090B;
+    color: #F5F5F5;
+    font-family: var(--font-body);
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #08090B;
+    color: #F5F5F5;
+    overflow-x: clip;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.85) sepia(0.25) saturate(0.8) hue-rotate(5deg);
+    cursor: pointer;
+    opacity: 0.85;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
